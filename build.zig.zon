@@ -1,0 +1,24 @@
+.{
+    .name = .spark,
+    .version = "0.0.1",
+    .fingerprint = 0x9d13cf2d57581b48,
+    .minimum_zig_version = "0.15.0",
+    .dependencies = .{
+        .glym = .{
+            .url = "git+https://github.com/glymmi/glym#68948a4d5aedaffc4f53b0f2ad5dff2cef734378",
+            .hash = "glym-0.0.1-rW-8WM9nAQD--lLA7CK5ocNuOD67CASd3RyBCAFA8LJ3",
+        },
+        .shimmer = .{
+            .url = "git+https://github.com/glymmi/shimmer#4a9e0ae63e9ccb918b57ecef75c4e9dccef69356",
+            .hash = "shimmer-0.0.1-7kSARSFNAgBTq02vNsIlJZeJon5nL7xPszh71C2yTq1d",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "examples",
+        "LICENSE",
+        "README.md",
+    },
+}
